@@ -1,0 +1,44 @@
+ Super Store Sales Dashboard – Project Information
+
+Project Title Super Store Sales Dashboard
+
+Description
+The Super Store Sales Dashboard is a Business Intelligence project developed to analyze and visualize sales performance data. The dashboard provides insights into key business metrics such as total sales, profit, quantity sold, customer segments, product categories, and regional performance. It helps businesses monitor trends, identify top-performing products, and make data-driven decisions through interactive visualizations.
+
+Objective
+To transform raw sales data into meaningful insights using data visualization techniques, enabling better business analysis and decision-making.
+
+Features
+
+* Sales and Profit Analysis
+* Region-wise Performance Tracking
+* Category and Sub-Category Analysis
+* Customer Segment Analysis
+* Monthly and Yearly Sales Trends
+* Interactive Filters and Slicers
+* KPI Cards for Sales, Profit, and Orders
+* Dynamic Charts and Visualizations
+
+Tools & Technologies
+
+* Power BI / Tableau
+* Microsoft Excel
+* Data Cleaning and Transformation
+* DAX (for Power BI)
+* Data Modeling
+
+Key Insights Generated:
+
+* Top-performing regions and states
+* Best-selling products and categories
+* Customer purchasing patterns
+* Monthly sales growth trends
+* Profitability analysis across products
+
+Benefits:
+
+* Improves business decision-making
+* Identifies sales opportunities
+* Tracks business performance effectively
+* Provides real-time visual insights
+
